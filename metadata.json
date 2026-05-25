@@ -1,0 +1,6 @@
+{
+  "name": "Refactor AI",
+  "description": "Yapay zeka detekli kod analiz aracı. Kod hatalarını bulur, performans ve güvenlik analizi yapar ve düzeltme önerileri sunar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

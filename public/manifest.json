@@ -1,0 +1,22 @@
+{
+  "short_name": "Refactor AI",
+  "name": "Refactor AI - Yapay Zeka Destekli Kod Analiz Platformu",
+  "description": "Yapay zeka uzmanlığı ile kodlarınızdaki hataları bulun, performans ve güvenlik analizi yapın.",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/isometric/192/code.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://img.icons8.com/isometric/512/code.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#6366f1",
+  "display": "standalone",
+  "orientation": "portrait"
+}
